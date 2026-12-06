@@ -1,0 +1,53 @@
+.flake8
+  s_eac56b11d8410c::t_825b0cc9764d16 1-2
+.github/workflows/static-analysis.yml
+  s_eac56b11d8410c::t_2f419e2ee71271 1-63
+.gitignore
+  s_eac56b11d8410c::t_dbdf68889e2ffb 1-7
+GitHubURL.txt
+  s_eac56b11d8410c::t_88709c6dddc6f8 1
+requirements-analysis.txt
+  s_eac56b11d8410c::t_4f769e83cb80af 1-7
+scripts/static-analysis.sh
+  s_eac56b11d8410c::t_8fffe6795f5e30 1-71
+src/ru/hse/Account.py
+  s_eac56b11d8410c::t_e09cc1a3680611 1-67
+src/ru/hse/IAccountDataSource.py
+  s_eac56b11d8410c::t_c045eb8c6f3cde 1-17
+src/ru/hse/IAuthorizationSource.py
+  s_eac56b11d8410c::t_f117b977ba09d1 1-21
+src/ru/hse/OperationException.py
+  s_eac56b11d8410c::t_9e93bb1218541e 1-10
+src/ru/hse/OperationResponse.py
+  s_eac56b11d8410c::t_d0a50af3adee2d 1-98
+src/ru/hse/client/ApiClient.py
+  s_eac56b11d8410c::t_cabbb2f19d81f1 1-76
+src/ru/hse/client/Client.py
+  s_eac56b11d8410c::t_236ae8c1f36b39 1-100
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py
+  s_eac56b11d8410c::t_4cdff41c4b44e5 1-451
+tests/ru/hse/client/TestServerlessAccountModuleData.py
+  s_eac56b11d8410c::t_796e55fb04c2b7 1-341
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py
+  s_eac56b11d8410c::t_b83767cc1ca35e 1-289
+tests/ru/hse/client/TestServerlessClientIntegrationData.py
+  s_eac56b11d8410c::t_703fc3dbbda6fc 1-631
+vulture_whitelist.py
+  s_eac56b11d8410c::t_156e3e2c74fc90 1-7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "34f3a620a990c4c45e2a33e64c09ba8fa4545c70",
+  "prompts": {},
+  "sessions": {
+    "s_eac56b11d8410c": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24b2d-e29b-7973-932a-95ef9b87ec17",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Roman Nikolaev <arem379@mail.ru>"
+    }
+  }
+}
